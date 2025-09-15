@@ -1,0 +1,32 @@
+* {
+    background-color: lightblue;
+    border: 1px palevioletred solid;
+}
+
+h3 {
+    color: bisque;
+}
+
+h4 {
+    background-color: lightgreen;
+    color: rgb(178, 235, 114);
+}
+
+.coralPara {
+    background-color: black;
+}
+
+#bluePara {
+    color: blue;
+}
+
+.Para {
+    background-color: yellow;
+    color: red;
+    font-size: 25px;
+}
+
+h5,
+p {
+    border: 5px rgb(111, 202, 241) solid;
+}
